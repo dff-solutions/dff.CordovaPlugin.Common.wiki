@@ -30,7 +30,7 @@
 | [dff-cordova-plugin-carmen](https://github.com/dff-solutions/dff-cordova-plugin-carmen)                     | 0.0.1         | | |
 | [dff-cordova-plugin-spy-controller](https://github.com/dff-solutions/dff-cordova-plugin-spy-controller)     |               | | |
 | [dff-cordova-plugin-estimote](https://github.com/dff-solutions/dff-cordova-plugin-estimote)                 | 0.0.1         | | |
-| [dff-cordova-plugin-datalogic](https://github.com/dff-solutions/dff-cordova-plugin-datalogic)               | | | |
+| [dff-cordova-plugin-datalogic](https://github.com/dff-solutions/dff-cordova-plugin-datalogic)               | 0.0.1 | | |
 | [dff.CordovaPlugin.ToughpadApi](https://github.com/dff-solutions/dff.CordovaPlugin.ToughpadApi)             | 0.0.2 | | |
 
 <!-- | [dff-cordova-plugin-demoapp](https://github.com/dff-solutions/dff-cordova-plugin-demoapp)                   | | | | -->
