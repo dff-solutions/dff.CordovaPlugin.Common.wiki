@@ -1,1 +1,1 @@
-- [Plugin-Übersicht](uebersicht)
+- [Plugin-Übersicht](Plugin-Übersicht)
