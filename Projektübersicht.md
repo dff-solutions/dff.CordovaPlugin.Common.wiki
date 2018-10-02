@@ -1,0 +1,35 @@
+| Plugin                                                                                                      | Version       | ArriView LIGHT | HES |
+| :---                                                                                                        | :---:         | :---:          | :---: |
+| [dff.CordovaPlugin.Sygic](https://github.com/dff-solutions/dff.CordovaPlugin.Sygic)                         | 13.8.3        | | |
+| [dff.CordovaPlugin.Shuttleworker2](https://github.com/dff-solutions/dff.CordovaPlugin.Shuttleworker2)       | 1.0.0-beta.10 | | |
+| [dff-cordova-plugin-ping](https://github.com/dff-solutions/dff-cordova-plugin-ping)                         | 1.0.0-beta.5  | | |
+| [dff.CordovaPlugin.Zebra](https://github.com/dff-solutions/dff.CordovaPlugin.Zebra)                         | 1.0.3         | | |
+| [motorola.CordovaPlugin.Datawedge](https://github.com/dff-solutions/motorola.CordovaPlugin.Datawedge)       | 0.3.0         | | |
+| [dff-cordova-plugin-mediaplayer](https://github.com/dff-solutions/dff-cordova-plugin-mediaplayer)           | 2.0.1         | | |
+| [dff.CordovaPlugin.EMDK.PowerManager](https://github.com/dff-solutions/dff.CordovaPlugin.EMDK.PowerManager) | 1.0.1         | | |
+| [dff-cordova-plugin-location](https://github.com/dff-solutions/dff-cordova-plugin-location)                 | 9.1.1         | | |
+| [dff.CordovaPlugin.Dagger2](https://github.com/dff-solutions/dff.CordovaPlugin.Dagger2)                     | 1.2.0         | | |
+| [dff-cordova-plugin-realm](https://github.com/dff-solutions/dff-cordova-plugin-realm)                       | 0.0.4         | | |
+| [dff-cordova-plugin-camera](https://github.com/dff-solutions/dff-cordova-plugin-camera)                     | 3.0.5         | | |
+| [dff-cordova-plugin-shuttle-worker](https://github.com/dff-solutions/dff-cordova-plugin-shuttle-worker)     | 1.3.0         | | |
+| [dff.CordovaPlugin.Logger](https://github.com/dff-solutions/dff.CordovaPlugin.Logger)                       | 1.0.0-beta.4  | | |
+| [dff-cordova-plugin-sqlite-storage](https://github.com/dff-solutions/dff-cordova-plugin-sqlite-storage)     | 2.2.2         | | |
+| [dff.cordova-plugin.nuance](https://github.com/dff-solutions/dff.cordova-plugin.nuance)                     | 1.0.9         | | |
+| [dff.CordovaPlugin.WifiManager](https://github.com/dff-solutions/dff.CordovaPlugin.WifiManager)             | 1.2.2         | | |
+| [dff-cordova-plugin-m3-sm10](https://github.com/dff-solutions/dff-cordova-plugin-m3-sm10)                   | 1.0.0         | | |
+| [dff.CordovaPlugin.Telephony](https://github.com/dff-solutions/dff.CordovaPlugin.Telephony)                 | 1.1.1         | | |
+| [dff.CordovaPlugin.Alert](https://github.com/dff-solutions/dff.CordovaPlugin.Alert)                         | 1.2.2         | | |
+| [dff.CordovaPlugin.Packagepay](https://github.com/dff-solutions/dff.CordovaPlugin.Packagepay)               | | | |
+| [dff.CordovaPlugin.Common](https://github.com/dff-solutions/dff.CordovaPlugin.Common)                       | | | |
+| [dff.Cordova-IP-Plugin](https://github.com/dff-solutions/dff.Cordova-IP-Plugin)                             | | | |
+| [dff-cordova-plugin-error](https://github.com/dff-solutions/dff-cordova-plugin-error)                       | | | |
+| [dff-cordova-plugin-crashreport](https://github.com/dff-solutions/dff-cordova-plugin-crashreport)           | | | |
+| [dff.CordovaPlugin.PackageManager](https://github.com/dff-solutions/dff.CordovaPlugin.PackageManager)       | | | |
+| [dff-cordova-plugin-honeywell](https://github.com/dff-solutions/dff-cordova-plugin-honeywell)               | | | |
+| [dff-cordova-plugin-carmen](https://github.com/dff-solutions/dff-cordova-plugin-carmen)                     | | | |
+| [dff-cordova-plugin-spy-controller](https://github.com/dff-solutions/dff-cordova-plugin-spy-controller)     | | | |
+| [dff-cordova-plugin-estimote](https://github.com/dff-solutions/dff-cordova-plugin-estimote)                 | | | |
+| [dff-cordova-plugin-datalogic](https://github.com/dff-solutions/dff-cordova-plugin-datalogic)               | | | |
+| [dff.CordovaPlugin.ToughpadApi](https://github.com/dff-solutions/dff.CordovaPlugin.ToughpadApi)             | | | |
+
+<!-- | [dff-cordova-plugin-demoapp](https://github.com/dff-solutions/dff-cordova-plugin-demoapp)                   | | | | -->
