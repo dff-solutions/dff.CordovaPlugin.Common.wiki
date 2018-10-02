@@ -1,5 +1,3 @@
-Generiert aus [Projektübersicht.xlsx](assets/Projektübersicht.xlsx)
-
 | Plugin | Version | ArriView LIGHT | ArriView Cloud | HES |
 | :--- | :---: | :---: | :---: | :---: |
 | [dff.CordovaPlugin.Sygic](https://github.com/dff-solutions/dff.CordovaPlugin.Sygic) | 13.8.3 |  |  |  13.8.2     |
