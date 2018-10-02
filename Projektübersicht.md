@@ -1,4 +1,3 @@
-# Projektübersicht
 | Plugin                                                                                                      | Version       | ArriView LIGHT | HES |
 | :---                                                                                                        | :---:         | :---:          | :---: |
 | [dff.CordovaPlugin.Sygic](https://github.com/dff-solutions/dff.CordovaPlugin.Sygic)                         | 13.8.3        | | |
