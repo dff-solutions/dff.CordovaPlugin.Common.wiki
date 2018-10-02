@@ -1,1 +1,17 @@
-Welcome!
+# Einleitung
+
+Dieses Wiki dokumentiert die dff Cordova Plugins.
+Eine Übersicht der vorhandenen Plugins zeigt die Seite
+- [Pluginübersicht](Pluginübersicht)
+
+Ein Überblick welche Plugin-Version in welchem Projekt verwendet wird zeigt
+- [Projektübersicht](Projektübersicht)
+
+Diese Plugins decken Funktionen ab, welche zur Zeit ihrer Erstellung nicht durch öffentliche Plugins
+zur Verfügung standen.
+
+# Cordova Plugins
+Die offizielle Suche für Plugins stellt Cordova bereit: [Cordova Plugins](https://cordova.apache.org/plugins/).
+Eine Anleitung zur Erstellung von Plugins stellt die [Cordova Dokumentation](https://cordova.apache.org/docs/en/latest/guide/hybrid/plugins) bereit.
+
+Auch [Ionic](https://ionicframework.com) stellt eine Übersicht allgemein verfügbarer Plugins bereit. **[Ionic Native](https://ionicframework.com/docs/native/)** ist ein Wrapper für Cordova Plugins in Typescript.
