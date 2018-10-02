@@ -1,4 +1,4 @@
-# Plugins
+# Übersicht
 - [dff.CordovaPlugin.Sygic](https://github.com/dff-solutions/dff.CordovaPlugin.Sygic)
 - [dff.CordovaPlugin.Shuttleworker2](https://github.com/dff-solutions/dff.CordovaPlugin.Shuttleworker2)
 - [dff-cordova-plugin-ping](https://github.com/dff-solutions/dff-cordova-plugin-ping)
