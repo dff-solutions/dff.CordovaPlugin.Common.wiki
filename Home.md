@@ -10,6 +10,9 @@ Ein Überblick welche Plugin-Version in welchem Projekt verwendet wird zeigt
 Diese Plugins decken Funktionen ab, welche zur Zeit ihrer Erstellung nicht durch öffentliche Plugins
 zur Verfügung standen.
 
+## Issue Tracking
+Issues zu allen Plugins werden im YouTrack Projekt [dff Cordova Plugins](https://dff.myjetbrains.com/youtrack/issues/DCP) verwaltet.
+
 # Cordova Plugins
 Die offizielle Suche für Plugins stellt Cordova bereit: [Cordova Plugins](https://cordova.apache.org/plugins/).
 Eine Anleitung zur Erstellung von Plugins stellt die [Cordova Dokumentation](https://cordova.apache.org/docs/en/latest/guide/hybrid/plugins) bereit.
