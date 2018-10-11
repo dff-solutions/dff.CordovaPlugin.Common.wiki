@@ -48,5 +48,6 @@ Neue Plugins sollten folgende Richtlinien beachten:
     - [Dagger](https://google.github.io/dagger/)
     - [Gson](https://github.com/google/gson)
     - [EventBus](http://greenrobot.org/eventbus/)
+    - [realm](https://realm.io/)
 
 Ausnahmen sind zu dokumentieren.
